@@ -1,27 +1,44 @@
-# AttusUsersApp
+# Attus Users App
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.3.5.
+Aplicação Angular para gerenciamento de usuários, desenvolvida como desafio técnico.
 
-## Development server
+## Tecnologias
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+- Angular 17
+- Angular Material
+- NgRx (Store, Effects, Entity)
+- RxJS
+- Jest
 
-## Code scaffolding
+## Instalação
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+```bash
+npm install
+```
 
-## Build
+## Executar
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+```bash
+npm start
+```
 
-## Running unit tests
+Acesse http://localhost:4200
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+## Testes
 
-## Running end-to-end tests
+```bash
+# Rodar testes
+npm test
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+# Cobertura
+npm run test:coverage
+```
 
-## Further help
+## Funcionalidades
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+- Listagem de usuários com filtro por nome (debounce 300ms)
+- Paginação na listagem
+- Cadastro e edição de usuários em modal
+- Validação de CPF, telefone e e-mail
+- Estado de loading e mensagem de erro
+- Dados mockados via array estático no service
